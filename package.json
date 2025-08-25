@@ -1,0 +1,16 @@
+{
+  "name": "scrath_saas",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Minimal SaaS Temp Mail Monorepo",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n client,server -c cyan,magenta \"pnpm --filter client dev\" \"pnpm --filter server dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
